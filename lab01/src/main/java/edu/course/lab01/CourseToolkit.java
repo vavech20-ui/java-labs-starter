@@ -42,7 +42,7 @@ public final class CourseToolkit {
         return true;
     }
 
-    public static double average(int[] values) {
+    public static float average(int[] values) {
         if (values == null || values.length == 0) {
             throw new IllegalArgumentException("Array must not be null or empty");
         }
@@ -50,6 +50,6 @@ public final class CourseToolkit {
         for (int value : values) {
             sum += value;
         }
-        return (double) sum / values.length;
+        return (float) sum / values.length;
     }
 }
